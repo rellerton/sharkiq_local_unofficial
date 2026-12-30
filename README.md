@@ -1,13 +1,13 @@
 # Shark IQ (Local, Unofficial) — Home Assistant Integration
 
 [![hassfest](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/hassfest.yml/badge.svg)](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/hassfest.yml)
-[![HACS](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/hacs.yml/badge.svg)](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/hacs.yml)
+[![Marketplace validation](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/hacs.yml/badge.svg?label=Marketplace)](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/hacs.yml)
 [![Tests](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/test.yml/badge.svg)](https://github.com/rellerton/sharkiq_local_unofficial/actions/workflows/test.yml)
 
 > [!IMPORTANT]
 > This fork is an experimental RV2500AA-focused build based on Andrew's map and
 > controls branch. It has completed a multi-run Home Assistant 2026.10 lab soak,
-> but it is not a HACS default repository.
+> but it is not listed in the Home Assistant Marketplace catalog.
 
 A Home Assistant custom integration for **Shark IQ robot vacuums**, powered by the [`sharklocal`](https://github.com/sharkiqlibs/sharklocal) library. Talks to your vacuums entirely over your LAN — no cloud account or internet round-trip.
 
@@ -31,13 +31,15 @@ Supports **multiple vacuums** — add each one through the UI and they appear as
 
 ## Installation
 
-### Option A: HACS (recommended)
+### Option A: Home Assistant Marketplace (2026.11 or newer)
 
-1. In HACS, go to **Integrations**
-2. Click the three-dot menu (top right) → **Custom repositories**
-3. Add `https://github.com/rellerton/sharkiq_local_unofficial` with category **Integration**
-4. Find **Shark IQ (Local, Unofficial)** in the integrations list and install
-5. Restart Home Assistant
+1. Open **Settings → Marketplace → Add from link**. Connect GitHub if prompted.
+2. Enter `https://github.com/rellerton/sharkiq_local_unofficial` under
+   **GitHub link** and select **Add**. If asked for a type, choose **Integration**.
+3. Open **Shark IQ (Local)** and select **Install**.
+4. Restart Home Assistant if prompted, then continue with [Setup](#setup).
+
+On Home Assistant 2026.10, use the manual instructions below.
 
 ### Option B: Manual
 
