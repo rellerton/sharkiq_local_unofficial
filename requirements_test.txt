@@ -1,3 +1,5 @@
 git+https://github.com/MatthewFlamm/pytest-homeassistant-custom-component@0.13.375#pytest-homeassistant-custom-component==0.13.375
 git+https://github.com/rellerton/sharklocal@b878bc814dbb34b258094684532bc8c797f7f75e#sharklocal==0.3.0.dev16
 PyTurboJPEG==1.8.3
+# The pinned Home Assistant test fixture patches habluetooth.util.recover_adapter.
+habluetooth==7.1.2
